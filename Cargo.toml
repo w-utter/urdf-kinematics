@@ -1,0 +1,37 @@
+[package]
+name = "k-urdf"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy_stl = { git = "https://github.com/stillonearth/bevy_stl.git", rev = "a75392d" }
+bevy_urdf = {git = "https://github.com/w-utter/bevy_urdf", branch = "dev"}
+#bevy_urdf = {path = "../bevy_urdf-dev/bevy_urdf"}
+urdf-rs = "0.9"
+bevy_rapier3d = { git = "https://github.com/lukasfri/bevy_rapier.git", rev="394257f", features = [
+    "simd-stable",
+    "serde-serialize",
+] }
+
+bevy = { version = "0.17", default-features = false, features = [
+    "bevy_asset",
+    "bevy_core_pipeline",
+    "bevy_pbr",
+    "bevy_state",
+    "bevy_winit",
+    "bevy_window",
+    "tonemapping_luts",
+    "x11",
+    "png",
+    "zstd_rust",
+] }
+bevy_flycam = { git = "https://github.com/stillonearth/bevy_flycam.git", rev = "aee5ff6" }
+bevy-inspector-egui = "0.34.0"
+tokio = { version = "1.0", features = ["full"] }
+env_logger = "0.11.8"
+bevy_infinite_grid = { git = "https://github.com/AllenDang/bevy_infinite_grid.git", rev = "e157d19" }
+bevy_panorbit_camera = "0.30"
+bevy_file_dialog = "0.9"
+
+k = "0.32"
+bevy_mesh_outline = {git = "https://github.com/gylleus/bevy_mesh_outline"}
